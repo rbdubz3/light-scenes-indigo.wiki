@@ -1,42 +1,19 @@
-# Sylvania Lightify Plugin for Indigo
+# Light Scenes Plugin for Indigo
 
-This [Indigo Domotics][5] plugin is for use with the [Sylvania Osram Lightify][2] color changing bulbs. The plugin is an extension of the Indigo 'Dimmer'
-device type, and hence supports 'most' of the dimmer functionality available in Indigo. It leverages an open source python library,
-which communicates with the [Lightify Hub][1] via LAN TCP port 4000 using a binary protocol.
-The plugin has NOT been tested with any other gateways besides the [Lightify Hub][1].
+The Light Scenes plugin supports creation of customized scenes. The plugin is compatible with the Indigo 'Dimmer' device type. Hence any device based on Indigo Dimmer should work. 
 
 ### Plugin Features
-* RGBW Support - extends the Indigo Dimmer device type - supports dimmer actions on/off/brightness/white levels/rgb levels
-* Device Types - supports 'Groups' ONLY (not individual bulbs)
-* Zigbee Hub - uses an open source tcp library - tested with the Lightify Hub ONLY
-* Scenes - supports creation of customized lighting scenes for the group of lights:
-  * 'Circadian' - automatically sets the group of lights based on time of day to match a 'circadian rhythm'
-  * 'Match Color/Temp' - all bulbs in a group will match the color/temp. Rotates the entire group through each of the different colors specified in the scene
-  * 'Rotate Color/Temp' - each bulb in a group can be a different color. Rotates each bulb through all the different colors specified in the scene
+* Scenes - creation of customized lighting scenes as pre-defined settings/sequences of on/off/brightness/white/rgb:
+  * 'Circadian' - automatically sets the Dimmer based on time of day to match a configurable 'circadian rhythm'.
+  * 'Match Color/Temp' - matches the color/temp/brightness. Rotates the entire group through each of the different colors specified in the scene.
+  
+### Supported Device Types
 
-### Supported Bulbs and Indigo Device Types
+* Indigo Dimmer Device Type
+The plugin can operate against any Indigo Dimmer device type. Vendor-specific lighting Indigo plugins expose a 'Group' of lights as a single Indigo Dimmer. As such, the scenes work fine, and will set all of the lights in the group to the same color/temp/brightness values. I've used the plugin with Hue, Sylvania Lightify, and standard non-color/white bulbs.
 
-##### Supported Lightify Bulbs
-Several different Lightify Zigbee bulbs have been used and work great.
-However, the plugin currently doesn't validate or check different Lightify bulbs to see if they are supported.
+NOTE: The plugin current does a 'best-effort' implementation and attempts to update whatever settings are available for the device. For example, you could technically use the 'Circadian' scene for Dimmers that don't actually do Color Temps. In this scenario, the plugin will simply update the brightness and skip color temp changes. 
 
-To date, the bulb types listed below have been used without issue. Product info can be found on the [Sylvania Osram Lightify][2] site:
-  * Color RGBW - A19 / BR30 / Indoor Flex Strip / RT 5|6 Recessed Can
-  * Tunable/Adjustable White - MR16 / Under Cabinet Light 18"
-
-The Color RGBW bulbs are more expensive, but highly recommended over the tunable/adjustable white ones. The main
-product deficiency with the tunable/adjustable white bulbs is they have a minimum color temp of 2700K. For the 'Circadian'
-scene functionality, it is desirable to go down much lower - closer to 1900K for a nice warm yellow/orange glow.
-
-##### Indigo Device Types
-As stated above, the plugin has ONLY been setup to work with Lightify Groups. Groups are setup via the Lightify mobile app.
-Support for a single bulb Device Type is TBD. You can still use the plugin with a single bulb however, you just need to
-setup a Lightify Group comprised of the single bulb. Apologies for this seeming lack of functionality - however, I built the
-plugin for use in my house where I'd always done several bulbs combined into a group.
-
-
-[1]: https://consumer.sylvania.com/our-products/smart/getting-started/
-[2]: https://consumer.sylvania.com/our-products/smart/sylvania-smart-zigbee-products-menu/index.jsp
-[3]: https://github.com/rbdubz3/sylvania-lightify-indigo/wiki
-[4]: https://github.com/rbdubz3/sylvania-lightify-indigo/releases
-[5]: http://www.indigodomo.com
+[1]: https://github.com/rbdubz3/light-scenes-indigo/wiki
+[2]: https://github.com/rbdubz3/light-scenes-indigo/releases
+[3]: http://www.indigodomo.com

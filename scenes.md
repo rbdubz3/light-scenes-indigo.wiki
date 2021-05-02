@@ -1,8 +1,6 @@
 ### Scenes
 
-The plugin supports creation of custom scenes - Circadian, Match Colors, and Rotate Colors.
-NOTE: Sylvania Lightify app and hub also supports creation of scenes. The plugin scenes are completely separate
-and don't integrate with the scenes from the Sylvania app.
+The plugin supports creation of custom scenes - Circadian and Match Colors. 
 
 ![Scene Config](wiki_images/scene-config.png "Scene Config")
 
@@ -17,7 +15,7 @@ recommeded (i.e. 10min=600secs)
 Automatically update color temperature and brightness based on circadian rythym - requires bulbs to support 'White Temperature'.
 Temperature values are in Kelvin and Brightness values are a percentage.
 
-This one is really very cool IMO :). I have several Lightify groups in my house and the Circadian scene provides perfect lighting.
+This one is really very cool IMO :). I have several groups in my house and the Circadian scene provides perfect lighting.
 Late night and early morning the lights are dim and yellow/orange-ish. They ramp-up in the morning to be bright and more white/blu-ish.
 Hence if you are concerned about too much blue light at night before bed, this scene has you covered.
 
@@ -50,9 +48,3 @@ Examples below:
   * RGB: 175,125,29,0,50,1000
   * Color Temp: 255,255,255,3000,75,1000
 
-#### Rotate Color/Temp
-
-Rotate Color/Temp - Bulbs in the group independently rotate through all color/temp settings.
-
-Settings are identical to the 'Match Color/Temp' scene. However, the plugin will set each bulb to a different
-color/temp setting and will rotate sequentially.

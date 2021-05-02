@@ -1,26 +1,20 @@
 ### Plugin Actions
 
-#### Dimmer Type actions
-The plugin extends Indigo 'dimmer type', and as a result can utilize the dimmer device type actions. The plugin
-supports the following:
-* On/Off
-* SetBrightness
-* Set RGB
-* Set Color Temp
-
-NOTE: Some of the dimmer type actions have yet to be implemented - brighten by/dim by
-
-#### Scene Actions
-
 The plugin provides actions to start and stop a scene.
+
+* 'Start Scene': choose the dimmer followed by the desired scene.
 
 ![Start Scene](wiki_images/start-scene.png "Start Scene")
 
-* For 'Start Scene', simply choose the desired scene for your device.
-* When a group is turned off, the scene will automatically be turned off.
+* 'Stop Scene': simply choose the desired dimmer.
 
 ### Scripting Support
 As with all plugins, actions defined by this plugin may be executed by Python scripts. Here's the information you need to script the actions in this plugin.
 
-Plugin ID: com.woodsmachine.indigoplugins.SylvaniaLightify
-
+```bash
+pluginId = "com.woodsmachine.indigoplugins.LightScenes"
+thePlugin= indigo.server.getPlugn(pluginId)
+theDevice = indigo.devices['someIndigoDimmerDevice']
+sceneId = 4 # The sceneId as shown in the plugin 'Edit Scenes' menu
+thePlugin.executeAction("startScene", deviceId=theDevice.id, props={'sceneId':sceneId})
+```
