@@ -29,7 +29,7 @@
 
   * [Circadian](scenes#circadian)
 
-  * [Match Color/Temp](scenes#match)
+  * [Match Color/Temp](scenes#match-colortemp)
 
 ### [Support and Troubleshooting](support-troubleshooting)
 
