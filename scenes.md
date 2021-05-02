@@ -10,6 +10,8 @@ The plugin supports creation of custom scenes - Circadian and Match Colors.
 * Scene Interval - Time in seconds between color/temp changes. For circadian, a higher value is
 recommeded (i.e. 10min=600secs)
 
+UX Disclaimer: The Edit Scenes UX could use some help. Apologies for the funky comma-separated values. One of these days if there is enough interest in the plugin I may finally spend some time to figure out the color picker UI and integrate it into the plugin. If you are a pro at this stuff and would like to collaborate, feel free to reach out.
+
 #### Circadian
 
 Automatically update color temperature and brightness based on circadian rythym - requires bulbs to support 'White Temperature'.

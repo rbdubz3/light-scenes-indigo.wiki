@@ -14,7 +14,11 @@ The Circadian scene is my favorite and most used in the household :). I have sev
 * Indigo Dimmer Device Type
 The plugin can operate against any Indigo Dimmer device type. Vendor-specific lighting Indigo plugins expose a 'Group' of lights as a single Indigo Dimmer. As such, the scenes work fine, and will set all of the lights in the group to the same color/temp/brightness values. I've used the plugin with Hue, Sylvania Lightify, and standard non-color/white bulbs.
 
-NOTE: The plugin current does a 'best-effort' implementation and attempts to update whatever settings are available for the device. For example, you could technically use the 'Circadian' scene for Dimmers that don't actually do Color Temps. In this scenario, the plugin will simply update the brightness and skip color temp changes. 
+### Disclosures
+
+* Edit Scenes UX Disclaimer: The Edit Scenes UX could use some help. Apologies for the funky comma-separated values and need to lookup RGB/Color Temp charts. One of these days if there is enough interest in the plugin I may finally spend some time to figure out the color picker UI and integrate it into the plugin. If you are a pro at this stuff and would like to collaborate, feel free to reach out.
+
+* Best Effort implementation: The plugin current does a 'best-effort' implementation and attempts to update whatever settings are available for the device. For example, you could technically use the 'Circadian' scene for Dimmers that don't actually do Color Temps. In this scenario, the plugin will simply update the brightness and skip color temp changes. 
 
 [1]: https://github.com/rbdubz3/light-scenes-indigo/wiki
 [2]: https://github.com/rbdubz3/light-scenes-indigo/releases
