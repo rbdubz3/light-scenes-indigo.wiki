@@ -15,7 +15,7 @@
 
   * [Plugin Config](install-setup#plugin-config)
 
-  * [Device Config](install-setup#device-config)
+  * [Scene Config](install-setup#scene-config)
 
 ### [Usage](usage)
 

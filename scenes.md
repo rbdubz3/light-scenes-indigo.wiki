@@ -15,7 +15,7 @@ recommeded (i.e. 10min=600secs)
 Automatically update color temperature and brightness based on circadian rythym - requires bulbs to support 'White Temperature'.
 Temperature values are in Kelvin and Brightness values are a percentage.
 
-This one is really very cool IMO :). I have several groups in my house and the Circadian scene provides perfect lighting.
+This one is really very cool IMO :). I have several Dimmers (or groups) in my house and the Circadian scene provides perfect lighting.
 Late night and early morning the lights are dim and yellow/orange-ish. They ramp-up in the morning to be bright and more white/blu-ish.
 Hence if you are concerned about too much blue light at night before bed, this scene has you covered.
 
@@ -34,7 +34,7 @@ Examples below:
 
 #### Match Color/Temp
 
-Match - Bulbs in the group always match color/temp. The scene allows you to specify a number of different color/temp
+Match - The dimmer (or group) will match the desired color/temp. The scene allows you to specify a number of different color/temp
 settings - including rgb/temp/brightness and transition time in millis.
 
 ![Match Color/Temp Scene](wiki_images/match-colors-scene.png "Match Color/Temp Scene")

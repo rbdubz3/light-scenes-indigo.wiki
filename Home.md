@@ -2,10 +2,12 @@
 
 The Light Scenes plugin supports creation of customized scenes. The plugin is compatible with the Indigo 'Dimmer' device type. Hence any device based on Indigo Dimmer should work. 
 
+The Circadian scene is my favorite and most used in the household :). I have several Dimmers(or groups) in my house and the Circadian scene provides perfect lighting. Late night and early morning the lights are dim and yellow/orange-ish. They ramp-up in the morning to be bright and more white/blu-ish. Hence if you are concerned about too much blue light at night before bed, this scene has you covered.
+
 ### Plugin Features
 * Scenes - creation of customized lighting scenes as pre-defined settings/sequences of on/off/brightness/white/rgb:
   * 'Circadian' - automatically sets the Dimmer based on time of day to match a configurable 'circadian rhythm'.
-  * 'Match Color/Temp' - matches the color/temp/brightness. Rotates the entire group through each of the different colors specified in the scene.
+  * 'Match Color/Temp' - matches the color/temp/brightness. Rotates the dimmer (or group) through each of the different colors specified in the scene.
   
 ### Supported Device Types
 
