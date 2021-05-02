@@ -1,4 +1,4 @@
-### Plugin Actions
+## Plugin Actions
 
 The plugin provides actions to start and stop a scene.
 
@@ -8,7 +8,7 @@ The plugin provides actions to start and stop a scene.
 
 * 'Stop Scene': simply choose the desired dimmer.
 
-### Scripting Support
+## Scripting Support
 As with all plugins, actions defined by this plugin may be executed by Python scripts. Here's the information you need to script the actions in this plugin.
 
 ```bash

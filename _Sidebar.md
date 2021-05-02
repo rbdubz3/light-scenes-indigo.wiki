@@ -7,7 +7,9 @@
 
   * [Plugin Features](home#plugin-features)
 
-  * [Supported Bulbs and Indigo Device Types](home#supported-bulbs-and-indigo-device-types)
+  * [Supported Device Types](home#supported-device-types)
+
+  * [Disclosures](home#supported-device-types)
 
 ### [Releases](releases)
 
@@ -19,7 +21,7 @@
 
 ### [Usage](usage)
 
-  * [Device Actions](usage#plugin-actions)
+  * [Plugin Actions](usage#plugin-actions)
 
   * [Scripting Support](usage#scripting-support)
 
