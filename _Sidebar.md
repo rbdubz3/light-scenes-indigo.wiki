@@ -1,6 +1,6 @@
 # Light Scenes Plugin for Indigo
 
-<img src="https://github.com/rbdubz3/light-scenes-indigo/blob/master/assets/img/lightscenes-icon.png" width="75"/>&nbsp;&nbsp;<img src="https://github.com/rbdubz3/light-scenes-indigo/blob/master/assets/img/indigo-icon.png" width="75"/>
+<img src="https://github.com/rbdubz3/light-scenes-indigo/blob/main/assets/img/lightscenes-icon.png" width="75"/>&nbsp;&nbsp;<img src="https://github.com/rbdubz3/light-scenes-indigo/blob/main/assets/img/indigo-icon.png" width="75"/>
 
 
 ### [Home](Home)
